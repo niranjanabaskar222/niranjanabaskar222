@@ -1,16 +1,32 @@
-## Hi there 👋
+# Hi, I'm Niranjana Baskar! 👋
 
-<!--
-**niranjanabaskar222/niranjanabaskar222** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Computer Science Engineering Student | Aspiring Software Engineer & AI/ML Engineer
 
-Here are some ideas to get you started:
+I'm a third-year Computer Science Engineering student passionate about building software applications and exploring Artificial Intelligence and Machine Learning.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 👩‍💻 About Me
+- 🎓 Currently pursuing Computer Science Engineering.
+- 💻 Learning Java, Python and problem-solving.
+- 🤖 Exploring Artificial Intelligence and Machine Learning.
+- 🌱 Improving my software development skills through practical projects.
+- 🎯 Working towards becoming a skilled Software Engineer.
+
+### 🛠️ Technologies & Tools
+
+- **Languages:** Java, Python, 
+- **AI/ML:** Machine Learning fundamentals
+- **Tools:** Git, GitHub, VS Code
+- **Currently Learning:** Data Structures, Software Engineering and AI/ML
+
+### 🚀 Goals
+- Build meaningful real-world projects.
+- Strengthen programming and problem-solving skills.
+- Explore Computer Vision and Machine Learning.
+- Contribute to collaborative software projects.
+
+### 📫 Connect With Me
+- GitHub: [@niranjanabaskar222](https://github.com/niranjanabaskar222)
+
+---
+
+*Learning, building and improving every day.* 🌱
