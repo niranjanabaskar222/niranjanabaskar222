@@ -33,6 +33,10 @@ I'm a third-year Computer Science Engineering student passionate about building 
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
+
+### 🚀 Featured Projects
+
+- **Credit Card Fraud Detection** – Machine learning project for identifying potentially fraudulent transactions.
 ---
 
 *Learning, building and improving every day.* 🌱
